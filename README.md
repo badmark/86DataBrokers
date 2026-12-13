@@ -35,21 +35,26 @@ docker compose up -d
 ## Architecture
 
 ```
-┌─────────────┐     ┌──────────────┐     ┌─────────────┐
-│   React UI   │────▶│  FastAPI API │────▶│   SQLite    │
-│  (port 3000) │     │ (port 8000)  │     │  + enc key  │
-└─────────────┘     └──────┬───────┘     └─────────────┘
-                           │
-                    ┌──────▼───────┐
-                    │ Worker Loop  │
-                    │ (poll & exec)│
-                    └──────┬───────┘
-                           │
-                    ┌──────▼───────┐
-                    │ Adapter YAML │
-                    │  Catalog     │
-                    └──────────────┘
+┌─────────────┐       ┌──────────────┐       ┌─────────────────┐
+│  React UI   │──────▶│  FastAPI API │──────▶│  SQLite / PG    │
+│ (Nginx:3000)│       │   (port 8000)│       │  + enc key      │
+└─────────────┘       └──────────────┘       └────────┬────────┘
+                                                      │
+                                              ┌───────▼────────┐
+                                              │  Worker Loop   │
+                                              │ (poll & exec)  │
+                                              └───────┬────────┘
+                                                      │
+                                              ┌───────▼────────┐
+                                              │ Adapter YAML   │
+                                              │   Catalog      │
+                                              └────────────────┘
 ```
+
+The API and the Worker are independent processes that both read/write the
+same database. The Worker polls for pending removal jobs, loads the
+corresponding adapter YAML, and executes the opt-out (or marks it
+`needs_manual` with a direct link for the user).
 
 - **Backend**: Python 3.12, FastAPI, SQLAlchemy, Fernet encryption
 - **Frontend**: React 18, Vite, served via Nginx
