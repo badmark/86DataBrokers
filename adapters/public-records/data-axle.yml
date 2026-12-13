@@ -1,0 +1,7 @@
+slug: data-axle
+name: Data Axle (formerly InfoUSA)
+category: public-records
+website: https://www.dataaxle.com
+opt_out_url: https://www.dataaxle.com/privacy-policy
+adapter_type: manual
+notes: Business / consumer data broker.

@@ -1,0 +1,9 @@
+slug: checkr
+name: Checkr
+category: public-records
+website: https://www.checkr.com
+opt_out_url: https://www.checkr.com/privacy
+adapter_type: manual
+notes: >
+  Background check platform used by employers. You can request your data
+  via their privacy page. Note: employers may still access via FCRA process.

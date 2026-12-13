@@ -1,0 +1,7 @@
+slug: rent-com
+name: Rent.com
+category: public-records
+website: https://www.rent.com
+opt_out_url: https://www.rent.com/privacy
+adapter_type: manual
+notes: Rental listing site.

@@ -1,0 +1,9 @@
+slug: google-personal-results
+name: Google Personal Results
+category: marketing
+website: https://www.google.com
+opt_out_url: https://myaccount.google.com/personalization
+adapter_type: manual
+notes: >
+  Google's personal results and ads personalization. Opt out via Google
+  Account settings. Also manage third-party ads via adssettings.google.com.

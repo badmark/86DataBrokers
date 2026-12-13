@@ -1,0 +1,9 @@
+slug: infousa
+name: InfoUSA
+category: public-records
+website: https://www.infousa.com
+opt_out_url: https://www.infousa.com/privacy-policy
+adapter_type: manual
+notes: >
+  Business and consumer data broker. Owned by Data Axle. Opt out via
+  privacy policy page.

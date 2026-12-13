@@ -1,0 +1,7 @@
+slug: zabasearch
+name: ZabaSearch
+category: people-search
+website: https://www.zabasearch.com
+opt_out_url: https://www.zabasearch.com/privacy
+adapter_type: manual
+notes: People search site, part of InfoTrack family.

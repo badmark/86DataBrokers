@@ -1,0 +1,7 @@
+slug: twitter-x
+name: Twitter / X
+category: other
+website: https://twitter.com
+opt_out_url: https://twitter.com/settings/privacy_and_safety
+adapter_type: manual
+notes: Social media. Manage privacy settings and data sharing preferences.

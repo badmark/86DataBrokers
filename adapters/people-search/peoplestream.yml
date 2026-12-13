@@ -1,0 +1,7 @@
+slug: peoplestream
+name: PeopleStream
+category: people-search
+website: https://www.peoplestream.com
+opt_out_url: https://www.peoplestream.com/opt-out
+adapter_type: manual
+notes: People search aggregator.

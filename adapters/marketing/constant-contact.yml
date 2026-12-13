@@ -1,0 +1,7 @@
+slug: constant-contact
+name: Constant Contact
+category: marketing
+website: https://www.constantcontact.com
+opt_out_url: https://www.constantcontact.com/legal/privacy-center
+adapter_type: manual
+notes: Email marketing platform.

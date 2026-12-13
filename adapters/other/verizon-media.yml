@@ -1,0 +1,7 @@
+slug: verizon-media
+name: Verizon Media (Yahoo/Oath)
+category: other
+website: https://www.verizonmedia.com
+opt_out_url: https://verizonmedia.com/privacy/
+adapter_type: manual
+notes: Media company (now Yahoo). Includes former Oath properties.

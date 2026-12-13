@@ -1,0 +1,7 @@
+slug: yahoo
+name: Yahoo
+category: other
+website: https://www.yahoo.com
+opt_out_url: https://privacy.yahoo.com/privacy/us/
+adapter_type: manual
+notes: Web portal / email / search.

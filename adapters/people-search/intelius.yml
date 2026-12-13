@@ -1,0 +1,9 @@
+slug: intelius
+name: Intelius
+category: people-search
+website: https://www.intelius.com
+opt_out_url: https://www.intelius.com/opt-out
+adapter_type: manual
+notes: >
+  Owned by InfoTrack. Opt-out form requires name and email. May also need
+  to opt out of the parent company's other sites.

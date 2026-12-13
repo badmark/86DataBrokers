@@ -1,0 +1,7 @@
+slug: address-search
+name: AddressSearch
+category: people-search
+website: https://www.addresssearch.com
+opt_out_url: https://www.addresssearch.com/opt-out
+adapter_type: manual
+notes: Address-based people search.

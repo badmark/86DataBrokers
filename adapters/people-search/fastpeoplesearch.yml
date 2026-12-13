@@ -1,0 +1,8 @@
+slug: fastpeoplesearch
+name: FastPeopleSearch
+category: people-search
+website: https://www.fastpeoplesearch.com
+opt_out_url: https://www.fastpeoplesearch.com/removal
+adapter_type: manual
+notes: >
+  People search site. Opt-out via removal page. May require email verification.

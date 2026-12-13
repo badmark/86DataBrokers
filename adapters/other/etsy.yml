@@ -1,0 +1,7 @@
+slug: etsy
+name: Etsy
+category: other
+website: https://www.etsy.com
+opt_out_url: https://www.etsy.com/legal/privacy
+adapter_type: manual
+notes: E-commerce marketplace.

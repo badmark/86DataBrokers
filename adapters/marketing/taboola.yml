@@ -1,0 +1,7 @@
+slug: taboola
+name: Taboola
+category: marketing
+website: https://www.taboola.com
+opt_out_url: https://www.taboola.com/privacy-policy
+adapter_type: manual
+notes: Content recommendation / native ad platform.

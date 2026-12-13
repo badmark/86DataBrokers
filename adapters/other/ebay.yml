@@ -1,0 +1,7 @@
+slug: ebay
+name: eBay
+category: other
+website: https://www.ebay.com
+opt_out_url: https://www.ebay.com/help/policies/member-behavior-policies/privacy-policy
+adapter_type: manual
+notes: E-commerce marketplace.

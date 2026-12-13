@@ -1,0 +1,7 @@
+slug: blackbook-data
+name: Blackbook Data
+category: public-records
+website: https://www.blackbookdata.com
+opt_out_url: https://www.blackbookdata.com/privacy-policy
+adapter_type: manual
+notes: Public records / background check aggregator.

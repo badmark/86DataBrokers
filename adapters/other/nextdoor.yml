@@ -1,0 +1,7 @@
+slug: nextdoor
+name: Nextdoor
+category: other
+website: https://nextdoor.com
+opt_out_url: https://nextdoor.com/privacy-center/
+adapter_type: manual
+notes: Neighborhood social network.

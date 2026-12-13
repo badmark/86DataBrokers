@@ -1,0 +1,9 @@
+slug: experian
+name: Experian
+category: public-records
+website: https://www.experian.com
+opt_out_url: https://www.experian.com/help/privacy-center.html
+adapter_type: manual
+notes: >
+  Credit bureau. Freeze credit, opt out of marketing, and request data
+  deletion via privacy center.

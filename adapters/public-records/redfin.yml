@@ -1,0 +1,7 @@
+slug: redfin
+name: Redfin
+category: public-records
+website: https://www.redfin.com
+opt_out_url: https://www.redfin.com/privacy
+adapter_type: manual
+notes: Real estate marketplace.

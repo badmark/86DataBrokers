@@ -1,0 +1,7 @@
+slug: braze
+name: Braze
+category: marketing
+website: https://www.braze.com
+opt_out_url: https://www.braze.com/privacy-policy
+adapter_type: manual
+notes: Customer engagement platform / mobile marketing.

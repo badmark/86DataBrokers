@@ -1,0 +1,7 @@
+slug: cars-com
+name: Cars.com
+category: public-records
+website: https://www.cars.com
+opt_out_url: https://www.cars.com/privacy-policy
+adapter_type: manual
+notes: Automotive marketplace / vehicle history data.

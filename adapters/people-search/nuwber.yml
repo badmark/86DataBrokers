@@ -1,0 +1,9 @@
+slug: nuwber
+name: Nuwber
+category: people-search
+website: https://www.nuwber.com
+opt_out_url: https://www.nuwber.com/opt-out
+adapter_type: manual
+notes: >
+  People search site. Known for aggressive marketing. Opt-out via their
+  removal page. May require proof of identity.

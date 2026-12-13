@@ -1,0 +1,9 @@
+slug: beenverified
+name: BeenVerified
+category: people-search
+website: https://www.beenverified.com
+opt_out_url: https://www.beenverified.com/app/optout/search
+adapter_type: manual
+notes: >
+  Requires creating an account to opt out. They offer a free 1-day trial
+  then charge; cancel after opt-out is confirmed.

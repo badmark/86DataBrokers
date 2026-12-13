@@ -1,0 +1,7 @@
+slug: autocheck
+name: AutoCheck
+category: public-records
+website: https://www.autocheck.com
+opt_out_url: https://www.autocheck.com/privacy-policy
+adapter_type: manual
+notes: Vehicle history report (owned by Experian).

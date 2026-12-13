@@ -1,0 +1,7 @@
+slug: branch
+name: Branch
+category: marketing
+website: https://branch.io
+opt_out_url: https://branch.io/privacy/
+adapter_type: manual
+notes: Mobile link tracking / deep linking / attribution.

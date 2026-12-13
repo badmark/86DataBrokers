@@ -1,0 +1,9 @@
+slug: zillow
+name: Zillow
+category: public-records
+website: https://www.zillow.com
+opt_out_url: https://www.zillow.com/privacy-center/
+adapter_type: manual
+notes: >
+  Real estate marketplace. Opt out of marketing and data sharing via
+  privacy center. Note: Zillow aggregates public property records.

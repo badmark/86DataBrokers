@@ -1,0 +1,7 @@
+slug: centurylink
+name: CenturyLink (Lumen)
+category: other
+website: https://www.centurylink.com
+opt_out_url: https://www.lumen.com/en-us/home/privacy.html
+adapter_type: manual
+notes: Telecom (now Lumen for business, CenturyLink for consumer).

@@ -1,0 +1,9 @@
+slug: linkedin
+name: LinkedIn
+category: other
+website: https://www.linkedin.com
+opt_out_url: https://www.linkedin.com/help/linkedin/answer/a539267
+adapter_type: manual
+notes: >
+  Professional networking. Opt out of data used for AI training and
+  third-party sharing via settings. Also manage ad preferences.

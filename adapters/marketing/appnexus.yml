@@ -1,0 +1,7 @@
+slug: appnexus
+name: AppNexus (Xandr)
+category: marketing
+website: https://www.appnexus.com
+opt_out_url: https://www.appnexus.com/en/platform/company/privacy-policy#opt-out
+adapter_type: manual
+notes: SSP/ad exchange. Opt out via privacy policy section.

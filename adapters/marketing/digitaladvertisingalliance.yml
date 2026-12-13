@@ -1,0 +1,9 @@
+slug: digitaladvertisingalliance
+name: Digital Advertising Alliance
+category: marketing
+website: https://optout.aboutads.info
+opt_out_url: https://optout.aboutads.info
+adapter_type: manual
+notes: >
+  DAA opt-out page. Opt out of behavioral advertising from DAA member
+  companies. One form covers many ad-tech firms.

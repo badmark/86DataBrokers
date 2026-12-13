@@ -1,0 +1,7 @@
+slug: apartmentlist
+name: ApartmentList
+category: public-records
+website: https://www.apartmentlist.com
+opt_out_url: https://www.apartmentlist.com/privacy
+adapter_type: manual
+notes: Rental listing / property data.

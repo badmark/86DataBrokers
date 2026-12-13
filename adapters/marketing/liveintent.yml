@@ -1,0 +1,7 @@
+slug: liveintent
+name: LiveIntent
+category: marketing
+website: https://www.liveintent.com
+opt_out_url: https://www.liveintent.com/privacy-policy
+adapter_type: manual
+notes: Email-based ad targeting / identity resolution.

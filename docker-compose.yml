@@ -1,0 +1,45 @@
+version: "3.9"
+
+services:
+  api:
+    build: ./backend
+    ports:
+      - "8000:8000"
+    environment:
+      - DQB_SECRET_KEY=${DQB_SECRET_KEY:-change-me-in-production}
+      - DQB_DATABASE_URL=sqlite:////app/data/databreachshield.db
+      - DQB_ADAPTER_CATALOG_DIR=/adapters
+      - DQB_ENCRYPTION_KEY=${DQB_ENCRYPTION_KEY:-}
+      - DQB_ALLOWED_ORIGINS=http://localhost:3000
+    volumes:
+      - data:/app/data
+      - ./adapters:/adapters:ro
+    restart: unless-stopped
+
+  worker:
+    build: ./backend
+    command: ["python", "-c", "from app.workers.worker import run_worker_loop; run_worker_loop()"]
+    environment:
+      - DQB_SECRET_KEY=${DQB_SECRET_KEY:-change-me-in-production}
+      - DQB_DATABASE_URL=sqlite:////app/data/databreachshield.db
+      - DQB_ADAPTER_CATALOG_DIR=/adapters
+      - DQB_ENCRYPTION_KEY=${DQB_ENCRYPTION_KEY:-}
+    volumes:
+      - data:/app/data
+      - ./adapters:/adapters:ro
+    depends_on:
+      - api
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - VITE_API_URL=http://localhost:8000
+    depends_on:
+      - api
+    restart: unless-stopped
+
+volumes:
+  data:

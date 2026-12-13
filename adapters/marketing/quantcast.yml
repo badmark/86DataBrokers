@@ -1,0 +1,7 @@
+slug: quantcast
+name: Quantcast
+category: marketing
+website: https://www.quantcast.com
+opt_out_url: https://www.quantcast.com/privacy-policy
+adapter_type: manual
+notes: Audience measurement / ad tech.

@@ -1,0 +1,10 @@
+slug: lexis-nexis
+name: LexisNexis
+category: public-records
+website: https://www.lexisnexis.com
+opt_out_url: https://optout.lexisnexis.com
+adapter_type: manual
+notes: >
+  Major public records and risk data broker. Opt-out via their dedicated
+  opt-out portal. May require mailing a form. Covers consumer reports,
+  property records, and more.

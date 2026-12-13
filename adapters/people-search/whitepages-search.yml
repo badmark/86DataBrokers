@@ -1,0 +1,7 @@
+slug: whitepages-search
+name: Whitepages Search
+category: people-search
+website: https://www.whitepages.com/search
+opt_out_url: https://www.whitepages.com/suppression-requests
+adapter_type: manual
+notes: Search variant of Whitepages.

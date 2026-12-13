@@ -1,0 +1,9 @@
+slug: truthfinder
+name: TruthFinder
+category: people-search
+website: https://www.truthfinder.com
+opt_out_url: https://www.truthfinder.com/opt-out
+adapter_type: manual
+notes: >
+  Owned by InfoTrack (same as Intelius, PeopleFinder). Subscription service —
+  cancel after opt-out if you had a trial.

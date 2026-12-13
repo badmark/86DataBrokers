@@ -1,0 +1,7 @@
+slug: trulia
+name: Trulia
+category: public-records
+website: https://www.trulia.com
+opt_out_url: https://www.trulia.com/about/privacy/
+adapter_type: manual
+notes: Real estate marketplace (owned by Zillow).

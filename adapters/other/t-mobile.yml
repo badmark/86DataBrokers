@@ -1,0 +1,7 @@
+slug: t-mobile
+name: T-Mobile
+category: other
+website: https://www.t-mobile.com
+opt_out_url: https://www.t-mobile.com/privacy-center
+adapter_type: manual
+notes: Telecom. Manage privacy and marketing preferences.

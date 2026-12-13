@@ -1,0 +1,7 @@
+slug: mailchimp
+name: Mailchimp
+category: marketing
+website: https://www.mailchimp.com
+opt_out_url: https://www.mailchimp.com/legal/privacy/
+adapter_type: manual
+notes: Email marketing platform. Unsubscribe via email footer or account.

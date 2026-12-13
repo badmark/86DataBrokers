@@ -1,0 +1,7 @@
+slug: quora
+name: Quora
+category: other
+website: https://www.quora.com
+opt_out_url: https://www.quora.com/about/privacy
+adapter_type: manual
+notes: Question-and-answer platform.

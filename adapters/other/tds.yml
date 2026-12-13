@@ -1,0 +1,7 @@
+slug: tds
+name: TDS Telecom
+category: other
+website: https://www.tds.com
+opt_out_url: https://www.tds.com/privacy
+adapter_type: manual
+notes: Telecom provider.

@@ -1,0 +1,9 @@
+slug: peekyou
+name: PeekYou
+category: people-search
+website: https://www.peekyou.com
+opt_out_url: https://www.peekyou.com/about/contact/optout.php
+adapter_type: manual
+notes: >
+  Social media aggregator / people search. Opt-out form requires name and
+  email. May take several days to process.

@@ -1,0 +1,7 @@
+slug: reddit
+name: Reddit
+category: other
+website: https://www.reddit.com
+opt_out_url: https://www.reddit.com/settings/privacy
+adapter_type: manual
+notes: Social news aggregation.

@@ -1,0 +1,8 @@
+slug: peoplefinder
+name: PeopleFinder
+category: people-search
+website: https://www.peoplefinder.com
+opt_out_url: https://www.peoplefinder.com/opt-out
+adapter_type: manual
+notes: >
+  Owned by InfoTrack. Same parent as Intelius — consider opting out of both.

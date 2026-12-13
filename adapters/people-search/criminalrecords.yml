@@ -1,0 +1,7 @@
+slug: criminalrecords
+name: CriminalRecords.com
+category: people-search
+website: https://www.criminalrecords.com
+opt_out_url: https://www.criminalrecords.com/opt-out
+adapter_type: manual
+notes: Criminal records search site.

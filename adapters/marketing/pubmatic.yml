@@ -1,0 +1,7 @@
+slug: pubmatic
+name: PubMatic
+category: marketing
+website: https://www.pubmatic.com
+opt_out_url: https://www.pubmatic.com/privacy-policy
+adapter_type: manual
+notes: SSP / ad exchange.

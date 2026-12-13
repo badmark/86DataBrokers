@@ -1,0 +1,7 @@
+slug: records-r-us
+name: RecordsRUs
+category: public-records
+website: https://www.recordsrus.com
+opt_out_url: https://www.recordsrus.com/opt-out
+adapter_type: manual
+notes: Public records search.

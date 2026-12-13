@@ -1,0 +1,9 @@
+slug: google-ads-settings
+name: Google Ads Settings
+category: marketing
+website: https://adssettings.google.com
+opt_out_url: https://adssettings.google.com
+adapter_type: manual
+notes: >
+  Google's ad personalization settings. Turn off ads personalization and
+  review interest-based topics.

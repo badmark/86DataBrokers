@@ -1,0 +1,9 @@
+slug: equifax
+name: Equifax
+category: public-records
+website: https://www.equifax.com
+opt_out_url: https://www.equifax.com/personal/credit-report-services/credit-freeze/
+adapter_type: manual
+notes: >
+  Credit bureau. Freeze credit to prevent new accounts. Also opt out of
+  marketing via equifax.com. File disputes for inaccurate data.

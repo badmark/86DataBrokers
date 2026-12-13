@@ -1,0 +1,7 @@
+slug: spyfly
+name: Spoke / Spoke.com
+category: people-search
+website: https://spoke.com
+opt_out_url: https://spoke.com/suppression
+adapter_type: manual
+notes: Duplicate of Spoke; some sources list it separately.

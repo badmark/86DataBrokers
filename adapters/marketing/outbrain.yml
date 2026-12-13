@@ -1,0 +1,7 @@
+slug: outbrain
+name: Outbrain
+category: marketing
+website: https://www.outbrain.com
+opt_out_url: https://www.outbrain.com/privacy-policy
+adapter_type: manual
+notes: Content recommendation / native ad platform.

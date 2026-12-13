@@ -1,0 +1,7 @@
+slug: twilio
+name: Twilio
+category: marketing
+website: https://www.twilio.com
+opt_out_url: https://www.twilio.com/legal/privacy
+adapter_type: manual
+notes: SMS / communication platform.

@@ -1,0 +1,8 @@
+slug: truepeoplesearch
+name: TruePeopleSearch
+category: public-records
+website: https://www.truepeoplesearch.com
+opt_out_url: https://www.truepeoplesearch.com/removal
+adapter_type: manual
+notes: >
+  People search site. Opt-out via removal page. Requires email verification.

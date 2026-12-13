@@ -1,0 +1,9 @@
+slug: choiceoptout
+name: ChoiceOptOut (Credit Bureaus)
+category: public-records
+website: https://www.optoutprescreen.com
+opt_out_url: https://www.optoutprescreen.com
+adapter_type: manual
+notes: >
+  Unified opt-out for pre-screened credit offers from all three bureaus
+  (Equifax, Experian, TransUnion). One form covers all three.

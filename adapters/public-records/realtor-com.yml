@@ -1,0 +1,7 @@
+slug: realtor-com
+name: Realtor.com
+category: public-records
+website: https://www.realtor.com
+opt_out_url: https://www.realtor.com/about/privacy-policy
+adapter_type: manual
+notes: Real estate marketplace.

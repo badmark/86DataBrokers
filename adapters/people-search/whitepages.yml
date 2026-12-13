@@ -1,0 +1,9 @@
+slug: whitepages
+name: Whitepages
+category: people-search
+website: https://www.whitepages.com
+opt_out_url: https://www.whitepages.com/suppression-requests
+adapter_type: manual
+notes: >
+  Manual opt-out required. Visit the suppression requests page, enter your
+  name and location, verify via email or phone. Processing takes up to 10 days.

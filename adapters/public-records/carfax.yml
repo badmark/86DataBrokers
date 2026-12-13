@@ -1,0 +1,7 @@
+slug: carfax
+name: Carfax
+category: public-records
+website: https://www.carfax.com
+opt_out_url: https://www.carfax.com/privacy-policy
+adapter_type: manual
+notes: Vehicle history report.

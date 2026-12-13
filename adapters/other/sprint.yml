@@ -1,0 +1,7 @@
+slug: sprint
+name: Sprint (T-Mobile)
+category: other
+website: https://www.sprint.com
+opt_out_url: https://www.t-mobile.com/privacy-center
+adapter_type: manual
+notes: Now part of T-Mobile. Use T-Mobile privacy center.

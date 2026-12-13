@@ -1,0 +1,9 @@
+slug: mylife
+name: MyLife
+category: people-search
+website: https://www.mylife.com
+opt_out_url: https://www.mylife.com/privacy/index.html
+adapter_type: manual
+notes: >
+  One of the most aggressive people-search sites. Opt-out via privacy page.
+  They may also sell your data to affiliates — opt out of those separately.

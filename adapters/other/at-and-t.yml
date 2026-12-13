@@ -1,0 +1,7 @@
+slug: at-and-t
+name: AT&T
+category: other
+website: https://www.att.com
+opt_out_url: https://www.att.com/privacy/privacy-center
+adapter_type: manual
+notes: Telecom. Manage privacy preferences and data sharing.

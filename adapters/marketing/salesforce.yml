@@ -1,0 +1,7 @@
+slug: salesforce
+name: Salesforce (Marketing Cloud)
+category: marketing
+website: https://www.salesforce.com
+opt_out_url: https://www.salesforce.com/company/privacy/
+adapter_type: manual
+notes: CRM / marketing automation.

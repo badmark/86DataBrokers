@@ -1,0 +1,9 @@
+slug: amazon
+name: Amazon
+category: other
+website: https://www.amazon.com
+opt_out_url: https://www.amazon.com/gp/privacy/
+adapter_type: manual
+notes: >
+  E-commerce. Manage data sharing preferences, ad preferences, and request
+  data deletion via Amazon Privacy Portal.

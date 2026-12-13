@@ -1,0 +1,7 @@
+slug: appsflyer
+name: AppsFlyer
+category: marketing
+website: https://www.appsflyer.com
+opt_out_url: https://www.appsflyer.com/privacy-policy
+adapter_type: manual
+notes: Mobile attribution / marketing analytics.

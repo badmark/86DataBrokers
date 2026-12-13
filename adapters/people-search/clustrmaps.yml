@@ -1,0 +1,8 @@
+slug: clustrmaps
+name: ClustrMaps
+category: people-search
+website: https://www.clustrmaps.com
+opt_out_url: https://www.clustrmaps.com/privacy
+adapter_type: manual
+notes: >
+  IP geolocation / visitor mapping. Opt out via privacy page.

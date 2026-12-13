@@ -1,0 +1,9 @@
+slug: facebook-off-network-ads
+name: Facebook Off-Platform Data
+category: marketing
+website: https://www.facebook.com
+opt_out_url: https://www.facebook.com/settings?tab=ads
+adapter_type: manual
+notes: >
+  Facebook/Instagram data used for off-platform advertising. Opt out via
+  Facebook Ad Settings. Also review "Your Facebook Information" downloads.

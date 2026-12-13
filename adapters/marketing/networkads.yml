@@ -1,0 +1,9 @@
+slug: networkads
+name: Network Advertising Initiative
+category: marketing
+website: https://optout.networkadvertising.org
+opt_out_url: https://optout.networkadvertising.org
+adapter_type: manual
+notes: >
+  NAI opt-out page. Opt out of interest-based advertising from NAI member
+  companies. Covers hundreds of ad-tech firms with one form.

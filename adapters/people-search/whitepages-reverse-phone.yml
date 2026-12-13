@@ -1,0 +1,7 @@
+slug: whitepages-reverse-phone
+name: Whitepages Reverse Phone
+category: people-search
+website: https://www.whitepages.com/reverse-phone
+opt_out_url: https://www.whitepages.com/suppression-requests
+adapter_type: manual
+notes: Same suppression process as main Whitepages.

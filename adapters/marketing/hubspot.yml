@@ -1,0 +1,7 @@
+slug: hubspot
+name: HubSpot
+category: marketing
+website: https://www.hubspot.com
+opt_out_url: https://www.hubspot.com/privacy-policy
+adapter_type: manual
+notes: CRM / marketing automation / email marketing.

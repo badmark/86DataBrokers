@@ -1,0 +1,9 @@
+slug: spoke
+name: Spoke
+category: people-search
+website: https://spoke.com
+opt_out_url: https://spoke.com/suppression
+adapter_type: manual
+notes: >
+  Professional networking data aggregator. Submit suppression request via
+  their website. May require phone verification.

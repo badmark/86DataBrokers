@@ -1,0 +1,9 @@
+slug: zoominfo
+name: ZoomInfo
+category: people-search
+website: https://www.zoominfo.com
+opt_out_url: https://www.zoominfo.com/opt-out
+adapter_type: manual
+notes: >
+  B2B contact database. Opt-out via their website. They aggregate professional
+  contact info. Note: opt-out may not remove all partner sites.

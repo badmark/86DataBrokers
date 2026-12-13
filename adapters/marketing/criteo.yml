@@ -1,0 +1,7 @@
+slug: criteo
+name: Criteo
+category: marketing
+website: https://www.criteo.com
+opt_out_url: https://www.criteo.com/privacy/
+adapter_type: manual
+notes: Retail-focused ad tech / retargeting.

@@ -1,0 +1,7 @@
+slug: tenancy-check
+name: TenancyCheck
+category: public-records
+website: https://www.tenancycheck.com
+opt_out_url: https://www.tenancycheck.com/privacy
+adapter_type: manual
+notes: Tenant screening / background check.

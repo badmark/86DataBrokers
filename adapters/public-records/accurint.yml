@@ -1,0 +1,7 @@
+slug: accurantis
+name: Accurint (LexisNexis)
+category: public-records
+website: https://www.accurint.com
+opt_out_url: https://optout.lexisnexis.com
+adapter_type: manual
+notes: LexisNexis product for locating individuals. Same opt-out as LexisNexis.

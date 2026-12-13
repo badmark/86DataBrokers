@@ -1,0 +1,8 @@
+slug: neighborwho
+name: NeighborWho
+category: people-search
+website: https://www.neighborwho.com
+opt_out_url: https://www.neighborwho.com/privacy-policy
+adapter_type: manual
+notes: >
+  People search / neighbor lookup. Opt out via privacy policy page.

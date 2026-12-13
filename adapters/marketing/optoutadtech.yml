@@ -1,0 +1,9 @@
+slug: optoutadtech
+name: OptOutAdTech
+category: marketing
+website: https://optoutadtech.com
+opt_out_url: https://optoutadtech.com/opt-out
+adapter_type: manual
+notes: >
+  Aggregator of opt-out pages for major ad-tech companies. Useful starting
+  point for broader ad-tech removal.
