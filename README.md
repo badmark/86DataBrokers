@@ -35,20 +35,20 @@ docker compose up -d
 ## Architecture
 
 ```
-┌─────────────┐       ┌──────────────┐       ┌─────────────────┐
-│  React UI   │──────▶│  FastAPI API │──────▶│  SQLite / PG    │
-│ (Nginx:3000)│       │   (port 8000)│       │  + enc key      │
-└─────────────┘       └──────────────┘       └────────┬────────┘
-                                                      │
-                                              ┌───────▼────────┐
-                                              │  Worker Loop   │
-                                              │ (poll & exec)  │
-                                              └───────┬────────┘
-                                                      │
-                                              ┌───────▼────────┐
-                                              │ Adapter YAML   │
-                                              │   Catalog      │
-                                              └────────────────┘
+┌───────────────┐       ┌───────────────┐       ┌───────────────────┐
+│   React UI    │──────▶│  FastAPI API  │──────▶│   SQLite / PG     │
+│ (Nginx: 3000) │       │   (: 8000)    │       │   + enc key       │
+└───────────────┘       └───────────────┘       └─────────┬─────────┘
+                                                          │
+                                                  ┌───────▼────────┐
+                                                  │  Worker Loop   │
+                                                  │  (poll & exec) │
+                                                  └───────┬────────┘
+                                                          │
+                                                  ┌───────▼────────┐
+                                                  │  Adapter YAML  │
+                                                  │    Catalog     │
+                                                  └────────────────┘
 ```
 
 The API and the Worker are independent processes that both read/write the
